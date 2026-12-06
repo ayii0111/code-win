@@ -1,0 +1,6 @@
+{
+  "name": "vscode-open-command-win",
+  "version": "1.0.0",
+  "description": "Windows: /code [path|name] opens a directory in VS Code (fuzzy name match), locally, without calling the model.",
+  "author": { "name": "ayii" }
+}

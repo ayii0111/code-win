@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "code-win",
+  "description": "Windows 版 /code：在 VS Code 開啟目錄（不經過模型）",
+  "owner": { "name": "ayii" },
+  "plugins": [
+    {
+      "name": "vscode-open-command-win",
+      "description": "/code：在 VS Code 開啟目錄，可帶路徑或模糊比對目錄名稱（Windows 版，不經過模型）",
+      "author": { "name": "ayii" },
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
