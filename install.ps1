@@ -44,7 +44,8 @@
         [void](Invoke-Claude plugin install $Id --scope user)
         Write-Host "  + plugin installed: $Id" -ForegroundColor Green
     }
-    if ($plugins -match "\b$([regex]::Escape($MacPlugin))@") {
+    # Same plugin name from another marketplace (e.g. custom-tools) is the macOS version.
+    if ($plugins -match "\b$([regex]::Escape($MacPlugin))@(?!$([regex]::Escape($Market))\b)") {
         Write-Warning "[$Plugin] the macOS version ($MacPlugin) is also installed and registers the same command; remove it: claude plugin uninstall $MacPlugin@<marketplace>"
     }
 
